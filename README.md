@@ -1,6 +1,14 @@
 # UTube Downloader
 
+<p align="center"><img src="GUI.png" ></p>
+
+
+
+
+
 A Qt 6 desktop application that provides a graphical front end for [`yt-dlp`](https://github.com/yt-dlp/yt-dlp). It supports audio extraction, complete video downloads, video-only downloads, playlist handling, browser-cookie authentication, progress reporting, cancellation, and dependency checks.
+
+<p align="center"><img src="dialog.png" ></p>
 
 > **Project note:** This document describes the source files in the supplied `UtubeDownLoader` archive. The archive also contains a generated `build/` directory and a `Patches/` copy of several source files. Build from the source tree, not from the archived build output.
 >
