@@ -1,0 +1,90 @@
+.
+├── build
+│   ├── CMakeCache.txt
+│   ├── CMakeFiles
+│   │   ├── 4.4.2
+│   │   │   ├── CMakeCXXCompiler.cmake
+│   │   │   ├── CMakeDetermineCompilerABI_CXX.bin
+│   │   │   ├── CMakeSystem.cmake
+│   │   │   └── CompilerIdCXX
+│   │   │       ├── a.out
+│   │   │       ├── CMakeCXXCompilerId.cpp
+│   │   │       └── tmp
+│   │   ├── cmake.check_cache
+│   │   ├── CMakeConfigureLog.yaml
+│   │   ├── CMakeDirectoryInformation.cmake
+│   │   ├── CMakeRuleHashes.txt
+│   │   ├── InstallScripts.json
+│   │   ├── Makefile2
+│   │   ├── Makefile.cmake
+│   │   ├── pkgRedirects
+│   │   ├── progress.marks
+│   │   ├── TargetDirectories.txt
+│   │   ├── UTube_DownLoader_autogen.dir
+│   │   │   ├── AutogenInfo.json
+│   │   │   ├── AutogenUsed.txt
+│   │   │   ├── build.make
+│   │   │   ├── cmake_clean.cmake
+│   │   │   ├── compiler_depend.make
+│   │   │   ├── compiler_depend.ts
+│   │   │   ├── DependInfo.cmake
+│   │   │   ├── ParseCache.txt
+│   │   │   └── progress.make
+│   │   ├── UTube_DownLoader_autogen_timestamp_deps.dir
+│   │   │   ├── build.make
+│   │   │   ├── cmake_clean.cmake
+│   │   │   ├── compiler_depend.make
+│   │   │   ├── compiler_depend.ts
+│   │   │   ├── DependInfo.cmake
+│   │   │   └── progress.make
+│   │   └── UTube_DownLoader.dir
+│   │       ├── build.make
+│   │       ├── cmake_clean.cmake
+│   │       ├── compiler_depend.make
+│   │       ├── compiler_depend.ts
+│   │       ├── DependencyChecker.cpp.o
+│   │       ├── DependencyChecker.cpp.o.d
+│   │       ├── DependInfo.cmake
+│   │       ├── depend.make
+│   │       ├── DownloadWorker.cpp.o
+│   │       ├── DownloadWorker.cpp.o.d
+│   │       ├── flags.make
+│   │       ├── link.d
+│   │       ├── link.txt
+│   │       ├── main.cpp.o
+│   │       ├── main.cpp.o.d
+│   │       ├── mainwindow.cpp.o
+│   │       ├── mainwindow.cpp.o.d
+│   │       ├── progress.make
+│   │       └── UTube_DownLoader_autogen
+│   │           ├── mocs_compilation.cpp.o
+│   │           └── mocs_compilation.cpp.o.d
+│   ├── cmake_install.cmake
+│   ├── Makefile
+│   ├── UTube_DownLoader
+│   └── UTube_DownLoader_autogen
+│       ├── deps
+│       ├── EWIEGA46WW
+│       │   ├── moc_DependencyChecker.cpp
+│       │   ├── moc_DependencyChecker.cpp.d
+│       │   ├── moc_DownloadWorker.cpp
+│       │   ├── moc_DownloadWorker.cpp.d
+│       │   ├── moc_mainwindow.cpp
+│       │   └── moc_mainwindow.cpp.d
+│       ├── include
+│       │   └── ui_mainwindow.h
+│       ├── moc_predefs.h
+│       ├── mocs_compilation.cpp
+│       └── timestamp
+├── CMakeLists.txt
+├── DependencyChecker.cpp
+├── DependencyChecker.h
+├── DownloadWorker.cpp
+├── DownloadWorker.h
+├── filestructure.log
+├── main.cpp
+├── mainwindow.cpp
+├── mainwindow.h
+└── mainwindow.ui
+
+14 directories, 74 files

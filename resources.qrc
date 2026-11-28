@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="images/me_circle.png">resources/me_circle.png</file>
+        <file alias="text/aboutme.html">resources/aboutme.html</file>
+    </qresource>
+</RCC>

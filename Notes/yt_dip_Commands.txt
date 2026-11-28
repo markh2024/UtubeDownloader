@@ -1,0 +1,2 @@
+yt-dlp --list-extractors --cookies-from-browser "firefox:/home/mark/.config/mozilla/firefox/7fvfd86c.default-release/" \
+  -F "https://www.youtube.com/watch?v=N-vGZH4UEzA"
